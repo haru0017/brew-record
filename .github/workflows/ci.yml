@@ -20,7 +20,14 @@ jobs:
       uses: ruby/setup-ruby@v1
       with:
         ruby-version: ${{ matrix.ruby-version }}
-        bundler-cache: true
+        bundler: 'default'
+        bundler-cache: false
+    
+    - name: Install dependencies (excluding development group)
+      run: |
+        bundle config set --local without 'development'
+        bundle config set --local frozen 'false'
+        bundle install
     
     - name: Run tests
       run: bundle exec rake test
