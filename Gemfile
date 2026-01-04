@@ -2,7 +2,7 @@
 
 source 'https://rubygems.org'
 
-ruby '3.4.8'
+ruby '>= 2.6'
 
 group :development, :test do
   gem 'minitest', '~> 5.14'
@@ -10,5 +10,8 @@ group :development, :test do
   gem 'rubocop', '~> 1.82'
   gem 'rubocop-minitest', '~> 0.37'
   gem 'rubocop-rake', '~> 0.7'
+end
+
+group :development do
   gem 'ruby-lsp', '~> 0.23.0', require: false
 end
