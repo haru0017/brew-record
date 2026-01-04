@@ -1,0 +1,22 @@
+# Bundler
+.bundle/
+/vendor/bundle/
+
+# Ruby LSP
+.ruby-lsp/
+
+# Build artifacts
+*.gem
+/pkg/
+
+# OS
+.DS_Store
+
+# Test/Coverage
+/coverage/
+/tmp/
+
+# Editor
+.vscode/
+*.swp
+*.swo
